@@ -1,0 +1,6 @@
+.retail/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.xlsx
+data/processed/
